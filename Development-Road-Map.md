@@ -7,4 +7,6 @@
 * Jyama - Log in form with partial redux merged
 * Jyama - Simple auth flow implemented
 * JEFrady -  Basic app styles and grid - Header - Homepage featured video
+## Nov 11th 2018
+* Harsh - Dreams listing component updated with calls from API
 
